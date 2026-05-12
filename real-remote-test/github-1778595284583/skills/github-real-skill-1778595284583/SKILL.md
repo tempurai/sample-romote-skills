@@ -1,8 +1,8 @@
 ---
 name: github-real-skill-1778595284583
-description: github source skill
+description: github published skill
 ---
 
-# github Source Skill
+# github Published Skill 1778595284583
 
-stamp: 1778595284583
+published-stamp: 1778595284583
